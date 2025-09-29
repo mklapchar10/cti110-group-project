@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>             
+  <meta charset="utf-8"/>     
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">        
+  <title>L14 Group4 Form</title> 
+  <link type="text/css" rel="stylesheet" href="lokesh-klapchar-group4-project-style.css">    
+</head>
+<body>
+<div class=".container">
+<header>
+  <h1>Tickets</h1>
+</header>	
+<form action="klapchar-group4-project-code.php" method="post">
+<section class=".user">
+    <fieldset>
+	 <legend class=".legend">User Information</legend>
+        <ul>
+	      <li>
+	        <label for="name">Name:</label>
+	        <input type="text" id="name" name="name" required>
+	      </li>
+          <li>
+	        <label for="phone">Phone Number:</label>
+		    <input type="tel" id="phone" name="phone" required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"> Example: 123-456-7890
+	      </li>
+	    </ul>
+	</fieldset>	
+</section>
+<section class=".ticket">	
+    <fieldset>
+	  <legend class=".legend">Tickets Needed</legend>
+        <ul>
+	      <li>
+	        <label for="adult">How Many Adult Tickets:</label>
+		    <input type="number" id="adult" name="adultTicket" value="1" min="1">
+	      </li>
+          <li>
+	        <label for="child">How Many Child Tickets:</label>
+		    <input type="number" id="child" name="childTicket" value="0" min="0">
+	      </li>
+	    </ul>
+	</fieldset>
+</section>
+<section class=".date">	
+    <fieldset>
+	  <legend class=".legend">Choose a Date</legend>
+        <ul>
+	      <li>
+	        <label id="date">Dates Available:</label>
+		    <label> <input type="radio" value="Apr 2021" name="date" required > Apr 2021 </label>
+			<label> <input type="radio" value="May 2021" name="date" required > May 2021 </label>
+			<label> <input type="radio" value="Jun 2021" name="date" required > Jun 2021 </label>
+	      </li>
+	    </ul>
+	</fieldset>	
+</section>
+<br>
+  <input type="submit" id="submit" class=".button" value="Purchase">
+</form>
+</div>
+</body>
+</html>  
